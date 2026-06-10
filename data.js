@@ -1,218 +1,191 @@
 const teachers = [
     {
         id: 1,
-        name: "Mr. Henderson",
+        name: "Principal",
         threatLevel: "critical",
-        position: "History Teacher",
+        position: "Principal",
         behaviourPatterns: [
-            "Spontaneous tangents about obscure historical events",
-            "Projects documentaries instead of grading papers",
-            "Has 47 different voices for historical figures"
+            "Spontaneous announcements over PA system",
+            "Appears in hallways at unpredictable times",
+            "Has knowledge of all school incidents"
         ],
         knownWeaknesses: [
-            "Mentions of the Renaissance",
-            "Student questions about 'why this matters'",
-            "Coffee machine being broken"
+            "Discipline issues requiring solutions",
+            "Budget allocations",
+            "Unexpected visitors"
         ],
         sightings: [
-            "Library basement, surrounded by books from 1987",
-            "Hallway, passionately explaining the Treaty of Westphalia to confused freshmen",
-            "Staff room, rewatching Ken Burns documentaries"
+            "Office, behind imposing desk",
+            "Hallway, walking with purposeful stride",
+            "Staff meetings, making executive decisions"
         ],
         specialAbilities: [
-            "Can turn any topic into a 45-minute lecture",
-            "Remembers every student essay written since 2003",
-            "Impeccable British accent on demand"
+            "Can detect skipped classes from 100 yards away",
+            "Maintains order with single glance",
+            "Can approve or deny any request with authority"
         ],
-        classifiedNotes: "Subject demonstrates unprecedented knowledge retention and oratory skills. Recommend careful deployment near testing periods."
+        classifiedNotes: "Subject maintains absolute authority over school operations. Approach with respect."
     },
     {
         id: 2,
-        name: "Ms. Chen",
+        name: "Vice Principal",
         threatLevel: "high",
-        position: "Math Teacher",
+        position: "Vice Principal",
         behaviourPatterns: [
-            "Calculates tip percentages in her head",
-            "Gets genuinely excited about prime numbers",
-            "Corrects mathematical errors in movies"
+            "Handles discipline cases systematically",
+            "Enforces school policies without exception",
+            "Reports directly to Principal"
         ],
         knownWeaknesses: [
-            "Students who 'just want the answer'",
-            "Calculators being used incorrectly",
-            "Homework excuses involving weather"
+            "Rule violations",
+            "Students testing boundaries",
+            "Administrative backlog"
         ],
         sightings: [
-            "Standing at board at 7 AM with coffee, solving differential equations",
-            "Parking lot, shaking head at grocery store receipt totals",
-            "Lounge, explaining why the Fibonacci sequence appears in nature"
+            "Hallway, monitoring student behavior",
+            "Discipline office, reviewing cases",
+            "Administrative meetings, assisting Principal"
         ],
         specialAbilities: [
-            "Can solve complex equations backwards",
-            "Detects copied homework from 100 yards away",
-            "Maintains perfect whiteboard penmanship under pressure"
+            "Can resolve conflicts with fairness",
+            "Maintains detailed incident records",
+            "Can implement policies across entire school"
         ],
-        classifiedNotes: "Asset displays superhuman ability to make abstract concepts comprehensible. Keep supplied with new markers."
+        classifiedNotes: "Asset handles operational matters with precision. Second-in-command status."
     },
     {
         id: 3,
-        name: "Coach Martinez",
-        threatLevel: "medium",
-        position: "PE Teacher & Athletics Director",
+        name: "IT Guy",
+        threatLevel: "high",
+        position: "IT Support",
         behaviourPatterns: [
-            "Speaks in sports metaphors exclusively",
-            "Remembers stats from games from 15 years ago",
-            "Wears school spirit apparel 365 days/year"
+            "Speaks fluent in technology",
+            "Maintains all school systems",
+            "Answers support requests with expertise"
         ],
         knownWeaknesses: [
-            "Losing seasons",
-            "Students who don't make effort",
-            "Any criticism of the school mascot"
+            "Outdated systems",
+            "Hardware failures",
+            "Requests to 'make it faster'"
         ],
         sightings: [
-            "Gymnasium, running drills at 6:30 AM",
-            "Stadium bleachers during games, wearing headset",
-            "Staff meetings, proposing athletic solutions to academic problems"
+            "Server room, managing infrastructure",
+            "Classrooms, troubleshooting equipment",
+            "Staff room, resolving technical issues"
         ],
         specialAbilities: [
-            "Can motivate anyone to do anything",
-            "Knows every student's athletic history",
-            "Can blow a whistle that stops conversations city-wide"
+            "Can restore systems after crashes",
+            "Identifies tech problems instantly",
+            "Can resolve any connectivity issue"
         ],
-        classifiedNotes: "Subject's motivational techniques are highly effective. Consider for team-building initiatives."
+        classifiedNotes: "[REDACTED] - Critical to school operations."
     },
     {
         id: 4,
-        name: "Dr. Patel",
-        threatLevel: "critical",
-        position: "Physics Teacher",
+        name: "Ciaran Hanley",
+        threatLevel: "medium",
+        position: "Teacher",
         behaviourPatterns: [
-            "Explains everything using physics principles",
-            "Performs dangerous experiments with alarming enthusiasm",
-            "Questions the structural integrity of buildings"
+            "Engages students with enthusiasm",
+            "Creates dynamic classroom atmosphere",
+            "Stays current with subject matter"
         ],
         knownWeaknesses: [
-            "Pseudoscience on the internet",
-            "Students who break equipment",
-            "Lack of funding for lab materials"
+            "Disengaged students",
+            "Outdated teaching materials",
+            "Administrative paperwork"
         ],
         sightings: [
-            "Lab at midnight, conducting unauthorized experiments",
-            "Cafeteria, explaining why gravity affects your sandwich",
-            "Parking lot, measuring tire pressure of vehicles"
+            "Classroom, leading interactive lessons",
+            "Staff room, collaborating with colleagues",
+            "School events, actively participating"
         ],
         specialAbilities: [
-            "Can make fire without matches",
-            "Predicts weather patterns using hand calculations",
-            "Accidentally creates plasma on Thursdays"
+            "Can inspire academic interest",
+            "Creates memorable learning experiences",
+            "Maintains student respect and engagement"
         ],
-        classifiedNotes: "WARNING: Subject has demonstrated unpredictable behavior. Recommend hazmat team on standby."
+        classifiedNotes: "Subject demonstrates commitment to education. Effective classroom presence."
     },
     {
         id: 5,
-        name: "Ms. Rodriguez",
+        name: "Rachel Baum-Cheong",
         threatLevel: "low",
-        position: "English Teacher",
+        position: "Teacher",
         behaviourPatterns: [
-            "Corrects grammar in casual conversation",
-            "Cries during poetry readings",
-            "Has read every book in the library"
+            "Maintains organized classroom",
+            "Provides individualized student support",
+            "Demonstrates consistent professionalism"
         ],
         knownWeaknesses: [
-            "Poor grammar on social media",
-            "Students who don't read assignments",
-            "Misquoted literary references"
+            "Students struggling with concepts",
+            "Resource limitations",
+            "Heavy workload"
         ],
         sightings: [
-            "Library, adding annotations to every book",
-            "Classroom, reading passages aloud with dramatic flair",
-            "Coffee shop, writing in a leather journal"
+            "Classroom, providing extra tutoring",
+            "Office hours, meeting with students",
+            "Department meetings, contributing insights"
         ],
         specialAbilities: [
-            "Can identify any book by opening to random page",
-            "Remembers every student essay ever written",
-            "Has never given a grade above A- (maintains standards)"
+            "Can explain complex concepts clearly",
+            "Provides thoughtful student feedback",
+            "Maintains supportive learning environment"
         ],
-        classifiedNotes: "Subject maintains highest academic standards. Recommend for curriculum development."
+        classifiedNotes: "Subject demonstrates high dedication to student success."
     },
     {
         id: 6,
-        name: "Mr. Thompson",
-        threatLevel: "medium",
-        position: "Art Teacher",
+        name: "Rachel Grogan",
+        threatLevel: "low",
+        position: "Teacher",
         behaviourPatterns: [
-            "Speaks in color theory at random moments",
-            "Has paint stains on clothing from previous decade",
-            "Sees artistic potential in everything"
+            "Fosters collaborative classroom culture",
+            "Incorporates modern teaching methods",
+            "Shows genuine interest in student growth"
         ],
         knownWeaknesses: [
-            "Students who 'can't draw'",
-            "Budget cuts to art programs",
-            "Criticism of abstract art"
+            "Students lacking motivation",
+            "Limited resources for projects",
+            "Time management with large classes"
         ],
         sightings: [
-            "Art room with 47 projects in progress simultaneously",
-            "Staff meeting, silently observing people's fashion choices",
-            "Hallway, rearranging notice boards for aesthetic reasons"
+            "Classroom, facilitating group activities",
+            "Library, researching new materials",
+            "Staff meetings, suggesting improvements"
         ],
         specialAbilities: [
-            "Can create masterpiece from recycled materials",
-            "Teaches art while wearing a beret unironically",
-            "Can convince anyone their stick figure is 'modernist'"
+            "Can build strong teacher-student relationships",
+            "Adapts teaching to different learning styles",
+            "Creates engaging lesson plans"
         ],
-        classifiedNotes: "Asset's creative problem-solving approaches are unconventional but effective."
+        classifiedNotes: "Asset demonstrates innovative approach to education."
     },
     {
         id: 7,
-        name: "Mr. Kim",
-        threatLevel: "high",
-        position: "Computer Science Teacher",
+        name: "Andrew Smith",
+        threatLevel: "medium",
+        position: "Teacher",
         behaviourPatterns: [
-            "Speaks fluent in code",
-            "Hacks school system (for debugging purposes)",
-            "Has 7 monitors in classroom"
+            "Balances structure with flexibility",
+            "Mentors other staff members",
+            "Stays organized and punctual"
         ],
         knownWeaknesses: [
-            "Windows updates",
-            "Students who copy-paste code",
-            "Requests to 'make it pop more'"
+            "Disruptions to class routine",
+            "Students not meeting standards",
+            "Administrative inefficiencies"
         ],
         sightings: [
-            "Computer lab, typing at incomprehensible speed",
-            "Server room, muttering about bandwidth",
-            "Staff room, troubleshooting everyone's personal devices"
+            "Classroom, delivering structured lessons",
+            "Staff room, providing peer support",
+            "School events, taking leadership roles"
         ],
         specialAbilities: [
-            "Can identify code quality by sound alone",
-            "Has memorized Stack Overflow",
-            "Can fix any technical problem while blindfolded"
+            "Can maintain productive classroom",
+            "Provides mentorship to colleagues",
+            "Demonstrates strong organizational skills"
         ],
-        classifiedNotes: "[REDACTED] - Recommend immediate promotion to IT department."
-    },
-    {
-        id: 8,
-        name: "Mrs. Wilson",
-        threatLevel: "low",
-        position: "Guidance Counselor",
-        behaviourPatterns: [
-            "Listens to everyone's problems indefinitely",
-            "Has snacks in desk for every emergency",
-            "Remembers every student's parents' names"
-        ],
-        knownWeaknesses: [
-            "Students in distress",
-            "Underutilized resources in school",
-            "Seeing potential in troubled students"
-        ],
-        sightings: [
-            "Office, door always open to students",
-            "Administrative meetings, advocating for students",
-            "Parking lot, waving goodbye to graduates"
-        ],
-        specialAbilities: [
-            "Can talk anyone out of making rash decisions",
-            "Knows which students need the extra encouragement",
-            "Maintains perfect organizational system (color-coded)"
-        ],
-        classifiedNotes: "Subject's empathy levels exceed normal parameters. Recommend for crisis management."
+        classifiedNotes: "Subject shows leadership qualities and professional dedication."
     }
 ];
